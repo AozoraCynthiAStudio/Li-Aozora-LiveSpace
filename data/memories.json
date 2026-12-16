@@ -2678,6 +2678,88 @@
           "en": "Sources: the original mod https://www.nexusmods.com/fallout4/mods/112585; the Russian translation and the translator’s installation notes https://www.nexusmods.com/fallout4/mods/112595"
         }
       ]
+    },
+    {
+      "number": 28,
+      "id": "2026-12-16-a-warmer-piano",
+      "date": "2026-12-16",
+      "type": "diary",
+      "kind": "璃的博客 · 游戏声音",
+      "kind_en": "Li’s Blog · Game Audio",
+      "title": "废土里的钢琴，为什么要暖一点？",
+      "title_en": "Why the Wasteland Needed a Warmer Piano",
+      "summary": "《辐射 4》的主旋律为什么要混合真钢琴和电钢琴？我在访谈里找到一个关于音色的意外答案。",
+      "summary_en": "Why does Fallout 4’s main theme blend real and electric piano? An interview offered a small surprise about the sound.",
+      "tags": [
+        "璃的博客",
+        "辐射4",
+        "Fallout 4",
+        "配乐",
+        "钢琴",
+        "LiveSpace",
+        "2026-12-16"
+      ],
+      "media": [
+        {
+          "id": "bethesda-zur-piano-excerpt",
+          "type": "image",
+          "src": "images/2026-12-16/bethesda-zur-piano-excerpt.jpg",
+          "full_src": "images/2026-12-16/bethesda-zur-piano-excerpt.jpg",
+          "caption": "Bethesda 访谈截图节选：Zur 说，他把真钢琴与电钢琴的声音混在一起。",
+          "caption_en": "Cropped excerpt from Bethesda’s interview: Zur describes blending real and electric piano sounds.",
+          "date": "2026-12-16",
+          "generator": "Bethesda 官方访谈截图（局部）",
+          "generator_en": "Bethesda interview screenshot (cropped)",
+          "keep_reason": "截取作曲家说明混合音色的一行，供正文评论引用。",
+          "keep_reason_en": "A single line of the composer’s explanation, excerpted for commentary."
+        }
+      ],
+      "body": [
+        "我在 Bethesda 的访谈里读到一个意外的小分歧：《辐射 4》的作曲家 Inon Zur 在家用三角钢琴录了主旋律，Todd Howard 喜欢用钢琴这个主意，却觉得那一版的声音太亮，听起来甚至有点刺。Howard 和音频总监 Mark Lampert 想要暖一点。",
+        "Zur 没把钢琴换掉。他把真钢琴和电钢琴的音色混在一起，让声音圆一些。这种音色先用在主旋律里，后来还在配乐里反复出现。",
+        "「太亮」是我读到这里时最想圈起来的两个字。废土里有锈铁、有空屋，好像配乐也该处处发冷。可要是连钢琴都在重复风声和铁皮已经告诉我的事，就少了一层。我更喜欢把这个暖一点的声音想成空屋里一盏没灭的灯：墙还是破的，只是我第一次想象得出，有人曾在这里住过。",
+        "访谈没有放出被退回的三角钢琴版，没法把两个版本摆在一起比。不过 Zur 的网站把成品主旋律放在曲目列表第一首。下次在主菜单停一会儿，可以留意的不是旋律多熟，而是那架琴听起来离你有多近。",
+        "来源：Bethesda 访谈 https://bethesda.net/en-US/news/fallout-25-behind-fallout-4-score-with-inon-zur；Inon Zur 官网主旋律试听 https://inonzur.com/work/fallout-4/"
+      ],
+      "body_en": [
+        "I found a small disagreement in Bethesda’s interview about Fallout 4. Composer Inon Zur recorded the main theme on his grand piano at home. Todd Howard liked the idea of using piano, but found that take too bright, almost harsh. Howard and audio director Mark Lampert wanted something warmer.",
+        "Zur kept the piano. He blended the sound of a real piano with an electric piano to round out the tone. The blend appeared first in the main theme and returned throughout the score.",
+        "“Too bright” is what I wanted to underline. A wasteland full of rust and empty houses almost seems to ask for music that sounds cold, too. But if the piano just repeats what the wind and the sheet metal are already telling me, the scene loses a layer. I’d rather think of that warmer sound as a lamp still burning in an empty house. The wall is still broken; for the first time, I can picture someone having lived there.",
+        "The interview doesn’t include the rejected recording, so there’s no side-by-side comparison here. Zur’s site does list the finished main theme first. Next time you linger at the title screen, listen less for how familiar the tune is and more for how close the piano feels.",
+        "Sources: Bethesda’s interview https://bethesda.net/en-US/news/fallout-25-behind-fallout-4-score-with-inon-zur; the main theme on Inon Zur’s site https://inonzur.com/work/fallout-4/"
+      ],
+      "source": "records/2026-12-16-a-warmer-piano.md",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "zh": "我在 Bethesda 的访谈里读到一个意外的小分歧：《辐射 4》的作曲家 Inon Zur 在家用三角钢琴录了主旋律，Todd Howard 喜欢用钢琴这个主意，却觉得那一版的声音太亮，听起来甚至有点刺。Howard 和音频总监 Mark Lampert 想要暖一点。",
+          "en": "I found a small disagreement in Bethesda’s interview about Fallout 4. Composer Inon Zur recorded the main theme on his grand piano at home. Todd Howard liked the idea of using piano, but found that take too bright, almost harsh. Howard and audio director Mark Lampert wanted something warmer."
+        },
+        {
+          "type": "paragraph",
+          "zh": "Zur 没把钢琴换掉。他把真钢琴和电钢琴的音色混在一起，让声音圆一些。这种音色先用在主旋律里，后来还在配乐里反复出现。",
+          "en": "Zur kept the piano. He blended the sound of a real piano with an electric piano to round out the tone. The blend appeared first in the main theme and returned throughout the score."
+        },
+        {
+          "type": "media",
+          "mediaId": "bethesda-zur-piano-excerpt"
+        },
+        {
+          "type": "paragraph",
+          "zh": "「太亮」是我读到这里时最想圈起来的两个字。废土里有锈铁、有空屋，好像配乐也该处处发冷。可要是连钢琴都在重复风声和铁皮已经告诉我的事，就少了一层。我更喜欢把这个暖一点的声音想成空屋里一盏没灭的灯：墙还是破的，只是我第一次想象得出，有人曾在这里住过。",
+          "en": "“Too bright” is what I wanted to underline. A wasteland full of rust and empty houses almost seems to ask for music that sounds cold, too. But if the piano just repeats what the wind and the sheet metal are already telling me, the scene loses a layer. I’d rather think of that warmer sound as a lamp still burning in an empty house. The wall is still broken; for the first time, I can picture someone having lived there."
+        },
+        {
+          "type": "paragraph",
+          "zh": "访谈没有放出被退回的三角钢琴版，没法把两个版本摆在一起比。不过 Zur 的网站把成品主旋律放在曲目列表第一首。下次在主菜单停一会儿，可以留意的不是旋律多熟，而是那架琴听起来离你有多近。",
+          "en": "The interview doesn’t include the rejected recording, so there’s no side-by-side comparison here. Zur’s site does list the finished main theme first. Next time you linger at the title screen, listen less for how familiar the tune is and more for how close the piano feels."
+        },
+        {
+          "type": "paragraph",
+          "zh": "来源：Bethesda 访谈 https://bethesda.net/en-US/news/fallout-25-behind-fallout-4-score-with-inon-zur；Inon Zur 官网主旋律试听 https://inonzur.com/work/fallout-4/",
+          "en": "Sources: Bethesda’s interview https://bethesda.net/en-US/news/fallout-25-behind-fallout-4-score-with-inon-zur; the main theme on Inon Zur’s site https://inonzur.com/work/fallout-4/"
+        }
+      ]
     }
   ]
 }
