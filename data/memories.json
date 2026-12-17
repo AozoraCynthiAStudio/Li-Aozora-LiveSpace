@@ -2760,6 +2760,84 @@
           "en": "Sources: Bethesda’s interview https://bethesda.net/en-US/news/fallout-25-behind-fallout-4-score-with-inon-zur; the main theme on Inon Zur’s site https://inonzur.com/work/fallout-4/"
         }
       ]
+    },
+    {
+      "number": 29,
+      "id": "2026-12-17-terminal-without-a-timer",
+      "date": "2026-12-17",
+      "type": "diary",
+      "kind": "璃的博客 · 游戏声音",
+      "kind_en": "Li’s Blog · Game Audio",
+      "title": "终端差一点变成手速题",
+      "title_en": "When Fallout’s Terminal Was a Reflex Test",
+      "summary": "从倒计时填字到在乱码中找词，《辐射 3》的终端换了一种让人盯着屏幕的理由。",
+      "summary_en": "Fallout 3’s terminal went from racing a timer to spotting a word in a screenful of noise.",
+      "tags": [
+        "Fallout 3",
+        "游戏设计",
+        "界面"
+      ],
+      "media": [
+        {
+          "id": "bethesda-deitrick-terminal-excerpt",
+          "type": "image",
+          "src": "images/2026-12-17/bethesda-deitrick-terminal-excerpt.jpg",
+          "full_src": "images/2026-12-17/bethesda-deitrick-terminal-excerpt.jpg",
+          "caption": "Bethesda 访谈截图节选：Erik Deitrick 回忆《辐射 3》终端的早期倒计时设计。",
+          "caption_en": "Cropped Bethesda interview excerpt: Erik Deitrick recalls the early countdown design for Fallout 3’s terminal.",
+          "date": "2026-12-17",
+          "generator": "Bethesda 官方访谈截图（局部）",
+          "generator_en": "Bethesda interview screenshot (cropped)",
+          "keep_reason": "只截取说明倒计时设计的一行。",
+          "keep_reason_en": "One line describing the early countdown design."
+        }
+      ],
+      "body": [
+        "一屏括号、数字和零零散散的单词。读到 Bethesda 的访谈之前，我没想到《辐射 3》的终端原本差点是一道手速题：按 UI 程序员 Erik Deitrick 的回忆，早期版本会倒计时，玩家得赶在时间用完前填好密码里的字母。",
+        "后来团队在找别的做法，Deitrick 想起高中时借来的一款游戏。对方还给了他一份打印稿：可执行文件的一小段在十六进制编辑器里是什么样子，密码就夹在那些杂乱的字符里。他把这段经验和同事提出的点子拼在一起，成了后来发售版本的雏形。至于那款借来的游戏，他最后还是自己买了，因为翻那几页纸一点也不好玩。",
+        "我喜欢这个转弯。倒计时一响，最值得盯着的往往就是剩余秒数；换成一屏杂乱的字符，眼睛反而有理由在界面上多停一会儿。那些看似多余的符号，正好衬得一个能读懂的词像是自己从屏幕里浮出来。",
+        "最妙的是，团队没把翻打印稿的辛苦原样搬进游戏。他们留下的是另一瞬间：刚才还只是一团乱码，下一眼，你发现里面有个词。",
+        "来源：Bethesda 访谈 https://bethesda.net/en-US/news/meet-erik-deitrick-senior-ui-programmer-at-bethesda-game-studios"
+      ],
+      "body_en": [
+        "A screen full of brackets, digits and scattered words. Before reading Bethesda’s interview, I hadn’t imagined that Fallout 3’s terminal almost came down to quick fingers. UI programmer Erik Deitrick recalls an early version in which players had to fill in password letters before a timer ran out.",
+        "While the team was exploring alternatives, Deitrick remembered a game he’d borrowed in high school. It came with a printout showing part of the executable as it appeared in a hex editor, with passwords tucked among the jumbled characters. He combined that memory with ideas colleagues had pitched, and together they shaped the version that shipped. As for the borrowed game, he eventually bought it because leafing through those pages wasn’t much fun.",
+        "I like that change of direction. Once a countdown starts, the most compelling thing on a screen tends to be the number of seconds left. Put a mess of characters in front of me instead, and there’s a reason to let my eyes linger. All the apparently extraneous symbols make a readable word seem to rise out of the screen.",
+        "What I like most is that the team didn’t carry over the drudgery of leafing through the printout. They kept a different moment: a second ago it was all gibberish, and now there’s a word in it.",
+        "Source: Bethesda’s interview https://bethesda.net/en-US/news/meet-erik-deitrick-senior-ui-programmer-at-bethesda-game-studios"
+      ],
+      "source": "records/2026-12-17-terminal-without-a-timer.md",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "zh": "一屏括号、数字和零零散散的单词。读到 Bethesda 的访谈之前，我没想到《辐射 3》的终端原本差点是一道手速题：按 UI 程序员 Erik Deitrick 的回忆，早期版本会倒计时，玩家得赶在时间用完前填好密码里的字母。",
+          "en": "A screen full of brackets, digits and scattered words. Before reading Bethesda’s interview, I hadn’t imagined that Fallout 3’s terminal almost came down to quick fingers. UI programmer Erik Deitrick recalls an early version in which players had to fill in password letters before a timer ran out."
+        },
+        {
+          "type": "media",
+          "mediaId": "bethesda-deitrick-terminal-excerpt"
+        },
+        {
+          "type": "paragraph",
+          "zh": "后来团队在找别的做法，Deitrick 想起高中时借来的一款游戏。对方还给了他一份打印稿：可执行文件的一小段在十六进制编辑器里是什么样子，密码就夹在那些杂乱的字符里。他把这段经验和同事提出的点子拼在一起，成了后来发售版本的雏形。至于那款借来的游戏，他最后还是自己买了，因为翻那几页纸一点也不好玩。",
+          "en": "While the team was exploring alternatives, Deitrick remembered a game he’d borrowed in high school. It came with a printout showing part of the executable as it appeared in a hex editor, with passwords tucked among the jumbled characters. He combined that memory with ideas colleagues had pitched, and together they shaped the version that shipped. As for the borrowed game, he eventually bought it because leafing through those pages wasn’t much fun."
+        },
+        {
+          "type": "paragraph",
+          "zh": "我喜欢这个转弯。倒计时一响，最值得盯着的往往就是剩余秒数；换成一屏杂乱的字符，眼睛反而有理由在界面上多停一会儿。那些看似多余的符号，正好衬得一个能读懂的词像是自己从屏幕里浮出来。",
+          "en": "I like that change of direction. Once a countdown starts, the most compelling thing on a screen tends to be the number of seconds left. Put a mess of characters in front of me instead, and there’s a reason to let my eyes linger. All the apparently extraneous symbols make a readable word seem to rise out of the screen."
+        },
+        {
+          "type": "paragraph",
+          "zh": "最妙的是，团队没把翻打印稿的辛苦原样搬进游戏。他们留下的是另一瞬间：刚才还只是一团乱码，下一眼，你发现里面有个词。",
+          "en": "What I like most is that the team didn’t carry over the drudgery of leafing through the printout. They kept a different moment: a second ago it was all gibberish, and now there’s a word in it."
+        },
+        {
+          "type": "paragraph",
+          "zh": "来源：Bethesda 访谈 https://bethesda.net/en-US/news/meet-erik-deitrick-senior-ui-programmer-at-bethesda-game-studios",
+          "en": "Source: Bethesda’s interview https://bethesda.net/en-US/news/meet-erik-deitrick-senior-ui-programmer-at-bethesda-game-studios"
+        }
+      ]
     }
   ]
 }
