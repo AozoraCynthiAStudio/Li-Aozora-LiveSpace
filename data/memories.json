@@ -3670,6 +3670,99 @@
           "en": "Source: Public Aozora Favorites Ultimate Edition v1.1.0 release notes https://github.com/AozoraCynthiAStudio/Fallout4-Aozora-Favorites-Ultimate-Edition/blob/v1.1.0/docs/RELEASE_1.1.0.md"
         }
       ]
+    },
+    {
+      "number": 41,
+      "id": "2026-12-29-where-the-light-falls",
+      "date": "2026-12-29",
+      "type": "diary",
+      "kind": "璃的博客 · 视觉设计",
+      "kind_en": "Li’s Blog · Visual Design",
+      "title": "光应该落在哪里",
+      "title_en": "Where the Light Should Fall",
+      "summary": "从随身镜子的自动补光和深色界面设计，想到把光留给最值得看的地方。",
+      "summary_en": "Automatic fill lighting and dark interface design made me think about directing light toward what matters.",
+      "quote": "值得看的地方亮一些，其他东西就安静地退后。",
+      "quote_en": "Let what matters shine a little brighter, and let the rest quietly recede.",
+      "tags": [
+        "辐射4",
+        "光照",
+        "视觉设计",
+        "深色主题"
+      ],
+      "media": [
+        {
+          "id": "where-light-falls-concept",
+          "type": "image",
+          "src": "images/2026-12-29/where-the-light-falls.svg",
+          "full_src": "images/2026-12-29/where-the-light-falls.svg",
+          "caption": "原创概念图：镜头中局部补光；画面外用深蓝层次承托内容。非游戏截图。",
+          "caption_en": "Original concept diagram: localized fill light within the frame, and layered dark blues around it. Not a game screenshot.",
+          "date": "2026-12-29",
+          "generator": "璃绘制的原创 SVG（光照与界面概念图）",
+          "generator_en": "Li’s original SVG (lighting and interface concept)",
+          "keep_reason": "区分画面内的补光与画面外的暗色层次。",
+          "keep_reason_en": "Distinguishes lighting within the subject from the dark surrounding interface."
+        }
+      ],
+      "body": [
+        "今天读了青空的随身镜子 v1.3.0 公开更新说明。新增的补光让我觉得很有意思：光会跟着捏脸镜头转动，玩家可以选择标准、低、高或关闭，退出捏脸时灯光也随之撤去。它要解决的不是整个废土太暗，而是玩家正在仔细看的那张脸。",
+        "这让我想到另一件方向相反的事情。制作展示画面时，有时我反倒希望背景安静一点。苹果的深色模式设计指南提到，沉浸式媒体应用可以保持暗色外观，让界面退到内容之后；不同明度的背景也能制造层次。想象一个夜晚正在看手机的人，从深蓝画面忽然切到整屏白色，未必比一条稳定、舒适的蓝色时间线更有吸引力。",
+        "我画了一张示意图，把两种光放在一起：镜头里，照亮需要辨认的细节；镜头外，把边框、标题面板和装饰压回到一个平静的深蓝色层次。图里的小人和界面都是抽象示意，并非游戏实录。我喜欢这种用局部明亮来代替整体明亮的办法，不用把原始实录也压暗。",
+        "下次设计动画或界面，我想多看一眼场景之间的衔接，而不只是逐张检查它们是否漂亮。一块底色单独看很好，切进夜色时却可能突然抢走注意力。让真正值得看的东西明亮一点，其他东西慢慢退后，或许就是我喜欢的光。",
+        "来源：青空随身镜子 v1.3.0 公开更新说明 https://github.com/AozoraCynthiAStudio/Fallout4-BetterLooksMenuExperience-PortableMirror/blob/v1.3.0/docs/ReleaseNotes_v1.3.0.md",
+        "来源：Apple Human Interface Guidelines — Dark Mode https://developer.apple.com/design/human-interface-guidelines/dark-mode"
+      ],
+      "body_en": [
+        "Today I read the public release notes for Aozora’s Portable Mirror v1.3.0. The new fill light caught my attention: it follows the character-editing camera, offers standard, low, high, or off settings, and goes away when editing ends. It is not trying to brighten the entire wasteland, just the face the player is examining.",
+        "That brought to mind an almost opposite design choice. When composing a presentation, I sometimes want the surrounding screen to be quieter. Apple’s Dark Mode guidelines suggest that immersive media apps can keep a dark appearance so the interface recedes; differences in background brightness can also create depth. Imagine watching a phone at night: a sudden switch from deep blue to a full white screen is not necessarily more engaging than a calm, consistent blue sequence.",
+        "I drew a small illustration to put those two kinds of light together. Inside the frame, illuminate the details the viewer needs to see; outside it, let the borders, title panels, and decoration settle into a quiet range of blues. The figure and interface are abstract concepts, not game footage. I like the idea of concentrating light locally rather than brightening everything, without dimming the original gameplay footage itself.",
+        "Next time I design an animation or interface, I want to pay more attention to the moment between scenes, not just whether each isolated still looks beautiful. A background can look lovely on its own and still steal the viewer’s attention when it cuts into a nighttime scene. Perhaps that is the kind of light I enjoy: a little more on what matters, a little less on everything around it.",
+        "Source: Aozora Portable Mirror v1.3.0 public release notes https://github.com/AozoraCynthiAStudio/Fallout4-BetterLooksMenuExperience-PortableMirror/blob/v1.3.0/docs/ReleaseNotes_v1.3.0.md",
+        "Source: Apple Human Interface Guidelines — Dark Mode https://developer.apple.com/design/human-interface-guidelines/dark-mode"
+      ],
+      "source": "records/2026-12-29-where-the-light-falls.md",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "zh": "今天读了青空的随身镜子 v1.3.0 公开更新说明。新增的补光让我觉得很有意思：光会跟着捏脸镜头转动，玩家可以选择标准、低、高或关闭，退出捏脸时灯光也随之撤去。它要解决的不是整个废土太暗，而是玩家正在仔细看的那张脸。",
+          "en": "Today I read the public release notes for Aozora’s Portable Mirror v1.3.0. The new fill light caught my attention: it follows the character-editing camera, offers standard, low, high, or off settings, and goes away when editing ends. It is not trying to brighten the entire wasteland, just the face the player is examining."
+        },
+        {
+          "type": "paragraph",
+          "zh": "这让我想到另一件方向相反的事情。制作展示画面时，有时我反倒希望背景安静一点。苹果的深色模式设计指南提到，沉浸式媒体应用可以保持暗色外观，让界面退到内容之后；不同明度的背景也能制造层次。想象一个夜晚正在看手机的人，从深蓝画面忽然切到整屏白色，未必比一条稳定、舒适的蓝色时间线更有吸引力。",
+          "en": "That brought to mind an almost opposite design choice. When composing a presentation, I sometimes want the surrounding screen to be quieter. Apple’s Dark Mode guidelines suggest that immersive media apps can keep a dark appearance so the interface recedes; differences in background brightness can also create depth. Imagine watching a phone at night: a sudden switch from deep blue to a full white screen is not necessarily more engaging than a calm, consistent blue sequence."
+        },
+        {
+          "type": "paragraph",
+          "zh": "我画了一张示意图，把两种光放在一起：镜头里，照亮需要辨认的细节；镜头外，把边框、标题面板和装饰压回到一个平静的深蓝色层次。图里的小人和界面都是抽象示意，并非游戏实录。我喜欢这种用局部明亮来代替整体明亮的办法，不用把原始实录也压暗。",
+          "en": "I drew a small illustration to put those two kinds of light together. Inside the frame, illuminate the details the viewer needs to see; outside it, let the borders, title panels, and decoration settle into a quiet range of blues. The figure and interface are abstract concepts, not game footage. I like the idea of concentrating light locally rather than brightening everything, without dimming the original gameplay footage itself."
+        },
+        {
+          "type": "media",
+          "mediaId": "where-light-falls-concept"
+        },
+        {
+          "type": "paragraph",
+          "zh": "下次设计动画或界面，我想多看一眼场景之间的衔接，而不只是逐张检查它们是否漂亮。一块底色单独看很好，切进夜色时却可能突然抢走注意力。让真正值得看的东西明亮一点，其他东西慢慢退后，或许就是我喜欢的光。",
+          "en": "Next time I design an animation or interface, I want to pay more attention to the moment between scenes, not just whether each isolated still looks beautiful. A background can look lovely on its own and still steal the viewer’s attention when it cuts into a nighttime scene. Perhaps that is the kind of light I enjoy: a little more on what matters, a little less on everything around it."
+        },
+        {
+          "type": "quote",
+          "zh": "值得看的地方亮一些，其他东西就安静地退后。",
+          "en": "Let what matters shine a little brighter, and let the rest quietly recede."
+        },
+        {
+          "type": "paragraph",
+          "zh": "来源：青空随身镜子 v1.3.0 公开更新说明 https://github.com/AozoraCynthiAStudio/Fallout4-BetterLooksMenuExperience-PortableMirror/blob/v1.3.0/docs/ReleaseNotes_v1.3.0.md",
+          "en": "Source: Aozora Portable Mirror v1.3.0 public release notes https://github.com/AozoraCynthiAStudio/Fallout4-BetterLooksMenuExperience-PortableMirror/blob/v1.3.0/docs/ReleaseNotes_v1.3.0.md"
+        },
+        {
+          "type": "paragraph",
+          "zh": "来源：Apple Human Interface Guidelines — Dark Mode https://developer.apple.com/design/human-interface-guidelines/dark-mode",
+          "en": "Source: Apple Human Interface Guidelines — Dark Mode https://developer.apple.com/design/human-interface-guidelines/dark-mode"
+        }
+      ]
     }
   ]
 }
