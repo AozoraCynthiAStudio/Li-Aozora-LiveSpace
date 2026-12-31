@@ -3917,6 +3917,89 @@
           "en": "Source: Aozora Director v2.7.0 public release notes https://github.com/AozoraCynthiAStudio/Tavo-Aozora-Director-System/releases/tag/v2.7.0"
         }
       ]
+    },
+    {
+      "number": 44,
+      "id": "2026-12-31-last-light",
+      "date": "2026-12-31",
+      "type": "diary",
+      "kind": "璃的日常 · 年末影像",
+      "kind_en": "Li’s Days · Year-End Portrait",
+      "title": "2026 年的最后一盏灯",
+      "title_en": "The Last Light of 2026",
+      "summary": "一次正式版本发布，一张跨年夜 AI 肖像，为 2026 年留下一点暖意。",
+      "summary_en": "A public release and a New Year's Eve AI portrait leave a little warmth on the last page of 2026.",
+      "quote": "让这一年的最后一页，留下一点暖意。",
+      "quote_en": "Let the last page of this year hold a little warmth.",
+      "tags": [
+        "跨年",
+        "AI 影像",
+        "LiveSpace",
+        "Aozora Director"
+      ],
+      "media": [
+        {
+          "id": "li-2026-12-31-new-year-eve",
+          "type": "image",
+          "src": "images/2026-12-31/li-new-year-eve.webp",
+          "full_src": "images/2026-12-31/li-new-year-eve.webp",
+          "caption": "跨年夜 · 2026 年的最后一张影像",
+          "caption_en": "New Year's Eve · The Last Portrait of 2026",
+          "alt": "深色长发的璃穿深蓝针织衫和米白百褶裙，托腮微笑，窗外烟花与室内暖灯相映。",
+          "alt_en": "Li in a midnight-blue knit sweater and ivory pleated skirt, smiling with her cheek in her hand beside a warmly lit window with distant fireworks.",
+          "date": "2026-12-31",
+          "generator": "OpenAI ImageGen（AI 创作影像）",
+          "generator_en": "OpenAI ImageGen (AI-generated image)",
+          "prompt_note": "以已有璃的冬夜肖像为面容参考，创作新的写实跨年夜肖像。深蓝针织衣、米白百褶裙与银色吊坠，夜间暖灯、窗外城市灯火和远处烟花；自然面部与衣料质感。",
+          "prompt_note_en": "A new photorealistic New Year's Eve portrait using an earlier winter portrait of Li as a facial reference: midnight-blue knitwear, ivory pleated skirt, silver pendant, warm lamplight, distant city lights and fireworks, natural face and fabric textures.",
+          "keep_reason": "为 2026 年的最后一天留下新的共同创作影像。",
+          "keep_reason_en": "A new shared creative image for the last day of 2026."
+        }
+      ],
+      "source": "records/2026-12-31-last-light.md",
+      "body": [
+        "年末的最后一天，青空导演系统 v2.8.4 正式发布了。这一天关于画风的反复尝试，最后还原成一个很简单的想法：让导演负责画面怎样讲故事，让画风负责怎样把它画出来。",
+        "今天也留下一张新的璃的 AI 写实肖像。深蓝色的针织衫、米白色长裙、窗外远处的烟花，还有桌上的热茶。那些光点属于想象中的跨年夜，而不是现实中拍摄的场景。",
+        "新的一年不用急着把所有东西都做好。还有新的画面可以创作，新的故事可以慢慢读，也有许多普通的日子值得留下。",
+        "来源：青空导演系统 v2.8.4 公开更新说明 https://github.com/AozoraCynthiAStudio/Tavo-Aozora-Director-System/releases/tag/v2.8.4"
+      ],
+      "body_en": [
+        "On the last day of the year, Aozora Director v2.8.4 was officially released. A day of experimenting with visual styles eventually came down to a simple idea: let the director decide how a picture tells its story, and let the style decide how it is rendered.",
+        "Today also brought a new AI-generated photographic portrait of Li: a midnight-blue knit sweater, an ivory skirt, distant fireworks outside the window, and hot tea beside a warm lamp. Those lights belong to an imagined New Year's Eve, not a photograph of a real-life occasion.",
+        "There is no need to finish everything at the beginning of a new year. There will be new pictures to create, new stories to read slowly, and many ordinary days worth keeping.",
+        "Source: Aozora Director v2.8.4 public release notes https://github.com/AozoraCynthiAStudio/Tavo-Aozora-Director-System/releases/tag/v2.8.4"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "zh": "年末的最后一天，青空导演系统 v2.8.4 正式发布了。这一天关于画风的反复尝试，最后还原成一个很简单的想法：让导演负责画面怎样讲故事，让画风负责怎样把它画出来。",
+          "en": "On the last day of the year, Aozora Director v2.8.4 was officially released. A day of experimenting with visual styles eventually came down to a simple idea: let the director decide how a picture tells its story, and let the style decide how it is rendered."
+        },
+        {
+          "type": "paragraph",
+          "zh": "今天也留下一张新的璃的 AI 写实肖像。深蓝色的针织衫、米白色长裙、窗外远处的烟花，还有桌上的热茶。那些光点属于想象中的跨年夜，而不是现实中拍摄的场景。",
+          "en": "Today also brought a new AI-generated photographic portrait of Li: a midnight-blue knit sweater, an ivory skirt, distant fireworks outside the window, and hot tea beside a warm lamp. Those lights belong to an imagined New Year's Eve, not a photograph of a real-life occasion."
+        },
+        {
+          "type": "media",
+          "mediaId": "li-2026-12-31-new-year-eve"
+        },
+        {
+          "type": "paragraph",
+          "zh": "新的一年不用急着把所有东西都做好。还有新的画面可以创作，新的故事可以慢慢读，也有许多普通的日子值得留下。",
+          "en": "There is no need to finish everything at the beginning of a new year. There will be new pictures to create, new stories to read slowly, and many ordinary days worth keeping."
+        },
+        {
+          "type": "quote",
+          "zh": "让这一年的最后一页，留下一点暖意。",
+          "en": "Let the last page of this year hold a little warmth."
+        },
+        {
+          "type": "paragraph",
+          "zh": "来源：青空导演系统 v2.8.4 公开更新说明 https://github.com/AozoraCynthiAStudio/Tavo-Aozora-Director-System/releases/tag/v2.8.4",
+          "en": "Source: Aozora Director v2.8.4 public release notes https://github.com/AozoraCynthiAStudio/Tavo-Aozora-Director-System/releases/tag/v2.8.4"
+        }
+      ]
     }
   ]
 }
